@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.utils;
+package com.atlauncher.utils;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
@@ -27,7 +27,7 @@ import java.util.Arrays;
 import org.junit.jupiter.api.Test;
 import org.mockito.MockedStatic;
 
-import org.lusd1.the_angel_launcher.managers.ConfigManager;
+import com.atlauncher.managers.ConfigManager;
 
 public class CurseForgeUtilsTest {
     @Test

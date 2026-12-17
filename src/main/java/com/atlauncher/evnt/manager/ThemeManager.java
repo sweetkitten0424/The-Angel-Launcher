@@ -15,14 +15,14 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.evnt.manager;
+package com.atlauncher.evnt.manager;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import javax.swing.SwingUtilities;
 
-import org.lusd1.the_angel_launcher.evnt.listener.ThemeListener;
+import com.atlauncher.evnt.listener.ThemeListener;
 
 public final class ThemeManager {
     private static final List<ThemeListener> listeners = new ArrayList<>();

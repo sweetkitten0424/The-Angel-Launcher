@@ -15,11 +15,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.data.modrinth;
+package com.atlauncher.data.modrinth;
 
 import java.util.List;
 
-import org.lusd1.the_angel_launcher.annot.ExcludeFromGsonSerialization;
+import com.atlauncher.annot.ExcludeFromGsonSerialization;
 import com.google.gson.annotations.SerializedName;
 
 public class ModrinthVersion {

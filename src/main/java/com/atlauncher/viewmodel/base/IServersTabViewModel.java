@@ -15,14 +15,14 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.viewmodel.base;
+package com.atlauncher.viewmodel.base;
 
 import java.util.List;
 import java.util.Optional;
 
 import javax.annotation.Nullable;
 
-import org.lusd1.the_angel_launcher.data.Server;
+import com.atlauncher.data.Server;
 
 import io.reactivex.rxjava3.core.Flowable;
 import io.reactivex.rxjava3.core.Observable;

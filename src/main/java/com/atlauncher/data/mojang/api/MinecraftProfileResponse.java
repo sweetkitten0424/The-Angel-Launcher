@@ -15,13 +15,13 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.data.mojang.api;
+package com.atlauncher.data.mojang.api;
 
 import java.io.IOException;
 import java.util.List;
 
-import org.lusd1.the_angel_launcher.annot.Json;
-import org.lusd1.the_angel_launcher.managers.LogManager;
+import com.atlauncher.annot.Json;
+import com.atlauncher.managers.LogManager;
 
 @Json
 public class MinecraftProfileResponse {

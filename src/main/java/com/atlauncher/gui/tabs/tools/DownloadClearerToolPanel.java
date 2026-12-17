@@ -15,14 +15,14 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.gui.tabs.tools;
+package com.atlauncher.gui.tabs.tools;
 
 import javax.swing.JLabel;
 
 import org.mini2Dx.gettext.GetText;
 
-import org.lusd1.the_angel_launcher.builders.HTMLBuilder;
-import org.lusd1.the_angel_launcher.managers.DialogManager;
+import com.atlauncher.builders.HTMLBuilder;
+import com.atlauncher.managers.DialogManager;
 
 public class DownloadClearerToolPanel extends AbstractToolPanel {
 

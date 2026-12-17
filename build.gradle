@@ -38,7 +38,7 @@ apply plugin: 'net.ltgt.errorprone'
 sourceCompatibility = '1.8'
 targetCompatibility = '1.8'
 
-group = 'org.lusd1.the_angel_launcher'
+group = 'com.atlauncher'
 version = rootProject.file('src/main/resources/version').text.trim().replace('.Beta', '')
 
 repositories {
@@ -112,7 +112,7 @@ dependencies {
 }
 
 application {
-    mainClass = 'org.lusd1.the_angel_launcher.App'
+    mainClass = 'com.atlauncher.App'
     applicationDefaultJvmArgs = [
         "-Djna.nosys=true",
         "-Djava.net.preferIPv4Stack=true",
@@ -179,8 +179,8 @@ jar {
             'SplashScreen-Image': '/assets/image/splash-screen.png',
             'Implementation-Title': project.name,
             'Implementation-Version': archiveVersion,
-            'Implementation-Vender': 'The-Angel-Launcher',
-            'Main-Class': 'org.lusd1.the_angel_launcher.App',
+            'Implementation-Vender': 'ATLauncher',
+            'Main-Class': 'com.atlauncher.App',
             'Multi-Release': 'true'
         )
     }
@@ -191,22 +191,22 @@ apollo {
         "ID"      : "java.lang.String",
         "DateTime": "java.util.Date"
     ]
-    packageName = "org.lusd1.the_angel_launcher.graphql"
+    packageName = "com.atlauncher.graphql"
 }
 
 gettext {
     translations {
         srcDir = 'src'
-        include = 'main/java/org/lusd1/the_angel_launcher/**/*.java'
+        include = 'main/java/com/atlauncher/**/*.java'
         excludes = [
-            'main/java/org/lusd1/the_angel_launcher/adapter/**/*.java',
-            'main/java/org/lusd1/the_angel_launcher/annot/**/*.java',
-            'main/java/org/lusd1/the_angel_launcher/collection/**/*.java',
-            'main/java/org/lusd1/the_angel_launcher/evnt/**/*.java',
-            'main/java/org/lusd1/the_angel_launcher/exceptions/**/*.java',
-            'main/java/org/lusd1/the_angel_launcher/interfaces/**/*.java',
-            'main/java/org/lusd1/the_angel_launcher/listener/**/*.java',
-            'main/java/org/lusd1/the_angel_launcher/utils/**/*.java'
+            'main/java/com/atlauncher/adapter/**/*.java',
+            'main/java/com/atlauncher/annot/**/*.java',
+            'main/java/com/atlauncher/collection/**/*.java',
+            'main/java/com/atlauncher/evnt/**/*.java',
+            'main/java/com/atlauncher/exceptions/**/*.java',
+            'main/java/com/atlauncher/interfaces/**/*.java',
+            'main/java/com/atlauncher/listener/**/*.java',
+            'main/java/com/atlauncher/utils/**/*.java'
         ]
         commentFormat = ' #. '
         outputFilename = 'translations.pot'
@@ -257,8 +257,8 @@ shadowJar {
 }
 
 macAppBundle {
-    mainClassName = 'org.lusd1.the_angel_launcher.App'
-    appName = 'The-Angel-Launcher'
+    mainClassName = 'com.atlauncher.App'
+    appName = 'ATLauncher'
     appStyle = 'universalJavaApplicationStub'
     runtimeConfigurationName = 'shadow'
     jarTask = 'shadowJar'
@@ -279,9 +279,9 @@ def currentYear() {
 }
 
 launch4j {
-    outfile = "The-Angel-Launcher-${project.version}.exe"
+    outfile = "ATLauncher-${project.version}.exe"
     jreMinVersion = "${project.targetCompatibility.toString()}"
-    mainClassName = 'org.lusd1.the_angel_launcher.App'
+    mainClassName = 'com.atlauncher.App'
     icon = "${projectDir}/src/main/resources/assets/image/icon.ico"
     version = "${project.version}"
     textVersion = "${project.version}"
@@ -357,7 +357,7 @@ task generateThirdPartyLibraries {
 }
 
 copyArtifacts.finalizedBy {
-    println 'The-Angel-Launcher has been built. Distribution files are located in the dist directory.'
+    println 'ATLauncher has been built. Distribution files are located in the dist directory.'
 }
 
 clean.doFirst {

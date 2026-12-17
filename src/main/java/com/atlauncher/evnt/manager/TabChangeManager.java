@@ -15,14 +15,14 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.evnt.manager;
+package com.atlauncher.evnt.manager;
 
 import java.util.ArrayList;
 import java.util.List;
 
 import javax.swing.SwingUtilities;
 
-import org.lusd1.the_angel_launcher.evnt.listener.TabChangeListener;
+import com.atlauncher.evnt.listener.TabChangeListener;
 
 public final class TabChangeManager {
     private static final List<TabChangeListener> listeners = new ArrayList<>();

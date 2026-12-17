@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.utils;
+package com.atlauncher.utils;
 
 import java.util.regex.Pattern;
 

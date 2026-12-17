@@ -15,12 +15,12 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.viewmodel.impl.settings;
+package com.atlauncher.viewmodel.impl.settings;
 
 import java.util.HashMap;
 import java.util.Map;
 
-import org.lusd1.the_angel_launcher.App;
+import com.atlauncher.App;
 
 import io.reactivex.rxjava3.core.Observable;
 import io.reactivex.rxjava3.subjects.BehaviorSubject;

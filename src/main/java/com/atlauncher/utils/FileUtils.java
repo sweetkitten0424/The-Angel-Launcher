@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.utils;
+package com.atlauncher.utils;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -23,9 +23,9 @@ import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 import java.util.stream.Stream;
 
-import org.lusd1.the_angel_launcher.App;
-import org.lusd1.the_angel_launcher.managers.LogManager;
-import org.lusd1.the_angel_launcher.utils.walker.DeleteDirVisitor;
+import com.atlauncher.App;
+import com.atlauncher.managers.LogManager;
+import com.atlauncher.utils.walker.DeleteDirVisitor;
 
 public class FileUtils {
     public static boolean delete(Path path) {

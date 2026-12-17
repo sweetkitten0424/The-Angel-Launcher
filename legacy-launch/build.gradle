@@ -6,9 +6,9 @@ plugins {
 sourceCompatibility = '1.8'
 targetCompatibility = '1.8'
 
-group = 'org.lusd1.the_angel_launcher'
+group = 'com.atlauncher'
 version = rootProject.file('src/main/resources/version').text.trim().replace('.Beta', '')
 
 application {
-    mainClass = 'org.lusd1.the_angel_launcher.mclauncher.legacy.LegacyMCLauncher'
+    mainClass = 'com.atlauncher.mclauncher.legacy.LegacyMCLauncher'
 }

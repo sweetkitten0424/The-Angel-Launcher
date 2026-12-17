@@ -15,11 +15,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.utils;
+package com.atlauncher.utils;
 
 import org.zeroturnaround.zip.NameMapper;
 
-import org.lusd1.the_angel_launcher.data.BackupMode;
+import com.atlauncher.data.BackupMode;
 
 public class ZipNameMapper {
     public static final NameMapper NORMAL_BACKUP = name -> {

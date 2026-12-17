@@ -15,11 +15,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.network;
+package com.atlauncher.network;
 
 import java.io.IOException;
 
-import org.lusd1.the_angel_launcher.managers.LogManager;
+import com.atlauncher.managers.LogManager;
 
 import okhttp3.Response;
 import okhttp3.ResponseBody;

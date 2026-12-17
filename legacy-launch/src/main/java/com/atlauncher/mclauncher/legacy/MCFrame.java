@@ -1,6 +1,6 @@
 /*
- * The-Angel-Launcher - https://github.com/The-Angel-Launcher/The-Angel-Launcher
- * Copyright (C) 2013-2022 The-Angel-Launcher
+ * ATLauncher - https://github.com/ATLauncher/ATLauncher
+ * Copyright (C) 2013-2022 ATLauncher
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.mclauncher.legacy;
+package com.atlauncher.mclauncher.legacy;
 
 import java.applet.Applet;
 import java.awt.Dimension;

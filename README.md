@@ -10,7 +10,7 @@ modpacks easily and quickly.
 
 ## Links
 
--   [The-Angel-Launcher Website](https://the-angel-launch-   [ATL-   [The-Angel-Launcher Discord](https://-   [ATLauncher -   [The-Angel-Launcher Facebook](https://www.f-   [ATLauncher Reddit](https://-   [The-Angel-Launcher Reddi-   [ATLauncher Twitter](https://twitter.com/ATL-   [The-
+-   [ATLauncher Website](https://the-angel-launch-   [ATL-   [ATLauncher Discord](https://-   [ATLauncher -   [ATLauncher Facebook](https://www.f-   [ATLauncher Reddit](https://-   [ATLauncher Reddi-   [ATLauncher Twitter](https://twitter.com/ATL-   [The-
 ## Contributing to ATLauncher
 
 Take a look at [CONTRIBUTING.md](CONTRIBUTING.md)

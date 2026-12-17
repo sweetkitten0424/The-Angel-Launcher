@@ -15,11 +15,11 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.data.json;
+package com.atlauncher.data.json;
 
 import java.util.List;
 
-import org.lusd1.the_angel_launcher.annot.Json;
+import com.atlauncher.annot.Json;
 
 @Json
 public class Deletes {

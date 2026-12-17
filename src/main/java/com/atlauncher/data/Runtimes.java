@@ -15,10 +15,10 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.data;
+package com.atlauncher.data;
 
-import org.lusd1.the_angel_launcher.annot.Json;
-import org.lusd1.the_angel_launcher.utils.OS;
+import com.atlauncher.annot.Json;
+import com.atlauncher.utils.OS;
 
 @Json
 public class Runtimes {

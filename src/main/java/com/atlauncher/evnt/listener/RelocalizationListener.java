@@ -15,7 +15,7 @@
  * You should have received a copy of the GNU General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
-package org.lusd1.the_angel_launcher.evnt.listener;
+package com.atlauncher.evnt.listener;
 
 /**
  * Allow a class to listen in to changes to the selected language.

@@ -1,6 +1,6 @@
 /*
- * The-Angel-Launcher - https://github.com/The-Angel-Launcher/The-Angel-Launcher
- * Copyright (C) 2013-2022 The-Angel-Launcher
+ * ATLauncher - https://github.com/ATLauncher/ATLauncher
+ * Copyright (C) 2013-2022 ATLauncher
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU General Public License as published by
